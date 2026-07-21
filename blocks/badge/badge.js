@@ -20,15 +20,15 @@ export default function decorate(block) {
   const badge = document.createElement('span');
   badge.className = [
     'badge-component',
-    `badge-component--${shape}`,
-    `badge-component--${size}`,
-    `badge-component--${tone}`,
-    `badge-component--${appearance}`,
+    `badge-component-${shape}`,
+    `badge-component-${size}`,
+    `badge-component-${tone}`,
+    `badge-component-${appearance}`,
   ].join(' ');
 
   if (avatarPicture || avatarImage) {
     const avatar = document.createElement('span');
-    avatar.className = 'badge-component__avatar';
+    avatar.className = 'badge-component-avatar';
     const media = avatarPicture || avatarImage;
     const clonedMedia = media.cloneNode(true);
     const img = clonedMedia.matches?.('img') ? clonedMedia : clonedMedia.querySelector('img');
@@ -38,7 +38,7 @@ export default function decorate(block) {
   }
 
   const text = document.createElement('span');
-  text.className = 'badge-component__text';
+  text.className = 'badge-component-text';
   text.textContent = label;
   badge.append(text);
 

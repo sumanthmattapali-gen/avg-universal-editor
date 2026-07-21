@@ -12,7 +12,7 @@
   min-height: 3rem;
 }
 
-.badge-component {
+.badge .badge-component {
   --badge-bg: var(--badge-blue);
   --badge-fg: #fff;
   --badge-border: var(--badge-bg);
@@ -33,21 +33,21 @@
   box-sizing: border-box;
 }
 
-.badge-component--small {
+.badge .badge-component-small {
   min-height: 1.75rem;
   padding: 0.3125rem 0.75rem;
   border-radius: 999px;
   font-size: 0.75rem;
 }
 
-.badge-component--large {
+.badge .badge-component-large {
   min-height: 2.25rem;
   padding: 0.375rem 1rem;
   border-radius: 999px;
   font-size: 0.875rem;
 }
 
-.badge-component--ribbon {
+.badge .badge-component-ribbon {
   min-width: 9.25rem;
   min-height: 2.5rem;
   padding-inline: 1.5rem;
@@ -56,31 +56,59 @@
   clip-path: polygon(0 0, 100% 0, 92% 50%, 100% 100%, 0 100%, 8% 50%);
 }
 
-.badge-component--ribbon.badge-component--small {
+.badge .badge-component-ribbon.badge-component-small {
   min-width: 7.5rem;
   min-height: 2.125rem;
   padding-inline: 1.25rem;
 }
 
-.badge-component--blue { --badge-bg: var(--badge-blue); --badge-fg: #fff; }
-.badge-component--pale-blue { --badge-bg: var(--badge-pale-blue); --badge-fg: #1d4f91; }
-.badge-component--green { --badge-bg: var(--badge-green); --badge-fg: #fff; }
-.badge-component--pale-green { --badge-bg: var(--badge-pale-green); --badge-fg: #12663a; }
-.badge-component--yellow { --badge-bg: var(--badge-yellow); --badge-fg: #202733; }
-.badge-component--red { --badge-bg: var(--badge-red); --badge-fg: #fff; }
-.badge-component--gray { --badge-bg: var(--badge-gray); --badge-fg: #fff; }
+.badge .badge-component-blue {
+  --badge-bg: var(--badge-blue);
+  --badge-fg: #fff;
+}
 
-.badge-component--outline {
+.badge .badge-component-pale-blue {
+  --badge-bg: var(--badge-pale-blue);
+  --badge-fg: #1d4f91;
+}
+
+.badge .badge-component-green {
+  --badge-bg: var(--badge-green);
+  --badge-fg: #fff;
+}
+
+.badge .badge-component-pale-green {
+  --badge-bg: var(--badge-pale-green);
+  --badge-fg: #12663a;
+}
+
+.badge .badge-component-yellow {
+  --badge-bg: var(--badge-yellow);
+  --badge-fg: #202733;
+}
+
+.badge .badge-component-red {
+  --badge-bg: var(--badge-red);
+  --badge-fg: #fff;
+}
+
+.badge .badge-component-gray {
+  --badge-bg: var(--badge-gray);
+  --badge-fg: #fff;
+}
+
+.badge .badge-component-outline {
   background: transparent;
   color: var(--badge-bg);
+
   --badge-border: var(--badge-bg);
 }
 
-.badge-component--ribbon.badge-component--outline {
+.badge .badge-component-ribbon.badge-component-outline {
   background: color-mix(in srgb, var(--badge-bg) 12%, transparent);
 }
 
-.badge-component__avatar {
+.badge .badge-component-avatar {
   width: 1.75rem;
   height: 1.75rem;
   flex: 0 0 auto;
@@ -91,29 +119,29 @@
   box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
 }
 
-.badge-component--small .badge-component__avatar {
+.badge .badge-component-small .badge-component-avatar {
   width: 1.375rem;
   height: 1.375rem;
   border-width: 2px;
 }
 
-.badge-component__avatar picture,
-.badge-component__avatar img {
+.badge .badge-component-avatar picture,
+.badge .badge-component-avatar img {
   display: block;
   width: 100%;
   height: 100%;
 }
 
-.badge-component__avatar img {
+.badge .badge-component-avatar img {
   object-fit: cover;
 }
 
-.badge-component__text {
+.badge .badge-component-text {
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 600px) {
-  .badge-component--ribbon {
+@media (width < 600px) {
+  .badge .badge-component-ribbon {
     min-width: 7rem;
   }
 }
