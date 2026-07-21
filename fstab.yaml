@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/sumanthmattapali-gen/avg-universal-editor/main"
+    url: "https://author-p149556-e1749225.adobeaemcloud.com/bin/franklin.delivery/sumanthmattapali-gen/avg-universal-editor/main"
     type: "markup"
     suffix: ".html"
